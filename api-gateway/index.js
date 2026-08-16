@@ -9,7 +9,7 @@ app.use(cors());
 app.use(
   "/api/auth",
   createProxyMiddleware({
-    target: "http://localhost:5001",
+    target: process.env.AUTH_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/auth": "" },
   }),
@@ -17,7 +17,7 @@ app.use(
 app.use(
   "/api/users",
   createProxyMiddleware({
-    target: "http://localhost:5002",
+    target: process.env.USER_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/users": "" },
   }),
@@ -25,7 +25,7 @@ app.use(
 app.use(
   "/api/ngos",
   createProxyMiddleware({
-    target: "http://localhost:5003",
+    target: process.env.NGO_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/ngos": "" },
   }),
@@ -33,7 +33,7 @@ app.use(
 app.use(
   "/api/reports",
   createProxyMiddleware({
-    target: "http://localhost:5004",
+    target: process.env.REPORT_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/reports": "" },
   }),
@@ -41,7 +41,7 @@ app.use(
 app.use(
   "/api/location",
   createProxyMiddleware({
-    target: "http://localhost:5005",
+    target: process.env.LOCATION_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/location": "" },
   }),
@@ -49,7 +49,7 @@ app.use(
 app.use(
   "/api/media",
   createProxyMiddleware({
-    target: "http://localhost:5006",
+    target: process.env.MEDIA_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/media": "" },
   }),
@@ -57,7 +57,7 @@ app.use(
 app.use(
   "/api/chat",
   createProxyMiddleware({
-    target: "http://localhost:5007",
+    target: process.env.CHAT_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/chat": "" },
   }),
@@ -65,7 +65,7 @@ app.use(
 app.use(
   "/api/notify",
   createProxyMiddleware({
-    target: "http://localhost:5008",
+    target: process.env.NOTIFICATION_SERVICE_URL,
     changeOrigin: true,
     pathRewrite: { "^/api/notify": "" },
   }),
