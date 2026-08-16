@@ -11,7 +11,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.AUTH_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/auth": "" },
   }),
 );
 app.use(
@@ -19,7 +18,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.USER_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/users": "" },
   }),
 );
 app.use(
@@ -27,7 +25,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.NGO_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/ngos": "" },
   }),
 );
 app.use(
@@ -35,7 +32,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.REPORT_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/reports": "" },
   }),
 );
 app.use(
@@ -43,7 +39,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.LOCATION_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/location": "" },
   }),
 );
 app.use(
@@ -51,7 +46,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.MEDIA_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/media": "" },
   }),
 );
 app.use(
@@ -59,7 +53,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.CHAT_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/chat": "" },
   }),
 );
 app.use(
@@ -67,7 +60,6 @@ app.use(
   createProxyMiddleware({
     target: process.env.NOTIFICATION_SERVICE_URL,
     changeOrigin: true,
-    pathRewrite: { "^/api/notify": "" },
   }),
 );
 
