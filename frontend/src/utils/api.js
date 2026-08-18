@@ -1,8 +1,12 @@
 import axios from "axios";
 
+const defaultApiUrl =
+  typeof window !== "undefined" && window.location.hostname === "localhost"
+    ? "http://localhost:5000"
+    : "https://mr-x-project-8.onrender.com";
+
 const api = axios.create({
-  baseURL:
-    import.meta.env.VITE_API_URL || "https://mr-x-project-8.onrender.com",
+  baseURL: import.meta.env.VITE_API_URL || defaultApiUrl,
 
   // Render free-tier services can take 30–50 seconds to wake up.
   timeout: 60000,
